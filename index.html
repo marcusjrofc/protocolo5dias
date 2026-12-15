@@ -4,26 +4,256 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mais Equilíbrio | Bebidas Saudáveis Prontas em Aracaju</title>
+    <title>Protocolo 5 Dias | Bebidas Saudáveis Prontas em Aracaju</title>
     <meta name="description"
         content="Bebidas saudáveis prontas para a sua rotina em Aracaju: Protocolo 5 Dias, Equilíbrio e Hype Drink. Peça direto pelo WhatsApp.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Outfit:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 20C4 10 10 4 20 4c0 10-6 16-16 16Z' fill='%232F6B1E'/%3E%3Cpath d='M4 20 14 10' stroke='%23fff' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E">
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
 
 <body>
 
-    <header></header>
+    <header class="top">
+        <a href="#hero" class="marca">
+            <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 20C4 10 10 4 20 4c0 10-6 16-16 16Z" fill="#2F6B1E" />
+                <path d="M4 20 14 10" stroke="#fff" stroke-width="1.6" stroke-linecap="round" />
+            </svg>
+            <span>Protocolo 5 dias</span>
+        </a>
+
+        <button class="menu-btn" aria-label="Abrir menu">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <nav class="nav">
+            <a href="#como-funciona">Como funciona</a>
+            <a href="#produtos">Produtos</a>
+            <a href="#ingredientes">Ingredientes</a>
+            <a href="#faq">Dúvidas</a>
+            <a href="https://api.whatsapp.com/send?phone=5579991510407&text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações%20sobre%20os%20produtos"
+                target="_blank" rel="noopener noreferrer" class="btn-contato-topo">
+                <i class="fab fa-whatsapp"></i> Contato
+            </a>
+        </nav>
+    </header>
     <main>
-        <section id="hero"></section>
-        <section id="como-funciona"></section>
-        <section id="produtos"></section>
-        <section id="ingredientes"></section>
-        <section id="sobre"></section>
-        <section id="faq"></section>
-        <section id="cta-final"></section>
+        <section id="hero" class="hero">
+            <div class="hero-texto">
+                <h1>Bebidas saudáveis prontas para deixar sua rotina mais leve.</h1>
+                <p>Protocolo 5 Dias, Equilíbrio e Hype Drink — preparadas com ingredientes selecionados, geladas e
+                    prontas para beber em Aracaju. Escolha o seu kit e peça direto pelo WhatsApp.</p>
+                <div class="hero-acoes">
+                    <a href="https://api.whatsapp.com/send?phone=5579991510407&text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informações%20sobre%20os%20produtos"
+                        target="_blank" rel="noopener noreferrer" class="btn">
+                        <i class="fab fa-whatsapp"></i> Pedir no WhatsApp
+                    </a>
+                    <a href="#produtos" class="btn btn-claro">Ver Produtos</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <img src="imgs/tresbebidas.png" alt="Bebidas Protocolo 5 Dias, Equilíbrio e Hype Drink">
+            </div>
+        </section>
+
+        <section id="como-funciona" class="secao">
+            <h2>Como funciona</h2>
+            <p class="secao-subtitulo">Sua rotina saudável sem complicação, direto na sua porta em Aracaju.</p>
+
+            <div class="passos-grid">
+                <div class="passo-card">
+                    <span class="passo-numero">1</span>
+                    <h3>Peça no WhatsApp</h3>
+                    <p>Escolha o Protocolo 5 Dias ou monte seu kit com Equilíbrio e Hype Drink.</p>
+                </div>
+
+                <div class="passo-card">
+                    <span class="passo-numero">2</span>
+                    <h3>Guarde na geladeira</h3>
+                    <p>Nossas bebidas são naturais. Mantenha refrigerado e, após abrir, consuma em até 24h.</p>
+                </div>
+
+                <div class="passo-card">
+                    <span class="passo-numero">3</span>
+                    <h3>Tome 1 por dia</h3>
+                    <p>Uma garrafa por dia, de preferência pela manhã, para sentir a rotina mais leve.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="produtos" class="secao">
+            <h2>Nossos Produtos</h2>
+            <p class="secao-subtitulo">Escolha o seu kit ou adicione uma dose extra de energia e foco no seu pedido.</p>
+
+            <div class="produtos-grid">
+                <article class="produto-card destaque">
+                    <img src="imgs/kit-protocolo.png" alt="Kit com 5 garrafas do Protocolo 5 Dias" class="produto-img">
+                    <div class="produto-conteudo">
+                        <span class="produto-tag">Mais pedido • Kit</span>
+                        <h3>Protocolo 5 Dias</h3>
+                        <p>Kit completo com 5 garrafas de 500ml prontas para beber. Pensado para trazer mais leveza,
+                            praticidade e ritmo saudável para a sua semana.</p>
+                        <a href="https://api.whatsapp.com/send?phone=5579991510407&text=Olá!%20Quero%20pedir%20o%20Kit%20Protocolo%205%20Dias"
+                            target="_blank" rel="noopener noreferrer" class="btn">
+                            <i class="fab fa-whatsapp"></i> Quero o Protocolo
+                        </a>
+                    </div>
+                </article>
+
+                <article class="produto-card">
+                    <img src="imgs/kit-equilibrio.png" alt="Kit de bebidas Equilíbrio" class="produto-img">
+                    <div class="produto-conteudo">
+                        <span class="produto-tag">Kit • Rotina diária</span>
+                        <h3>Kit Equilíbrio</h3>
+                        <p>Kit de bebidas naturais de 500ml preparadas com ingredientes selecionados para acompanhar sua
+                            rotina com frescor, hidratação e bem-estar.</p>
+                        <a href="https://api.whatsapp.com/send?phone=5579991510407&text=Olá!%20Quero%20saber%20mais%20sobre%20o%20Kit%20Equilíbrio"
+                            target="_blank" rel="noopener noreferrer" class="btn">
+                            <i class="fab fa-whatsapp"></i> Pedir Kit Equilíbrio
+                        </a>
+                    </div>
+                </article>
+
+                <article class="produto-card">
+                    <img src="imgs/hype-drink.png" alt="Copo de 500ml com tampa do Hype Drink" class="produto-img">
+                    <div class="produto-conteudo">
+                        <span class="produto-tag">Unidade • 500ml • Vários sabores</span>
+                        <h3>Hype Drink</h3>
+                        <p>Bebida funcional pronta para beber que entrega mais energia e melhora o foco no seu dia. Zero
+                            açúcar, baixas calorias, sem glúten e sem sódio.</p>
+                        <a href="https://api.whatsapp.com/send?phone=5579991510407&text=Olá!%20Quero%20pedir%20o%20Hype%20Drink%20e%20ver%20os%20sabores%20disponíveis"
+                            target="_blank" rel="noopener noreferrer" class="btn">
+                            <i class="fab fa-whatsapp"></i> Ver sabores no WhatsApp
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="ingredientes" class="secao">
+            <h2>Ingredientes e cuidado</h2>
+            <p class="secao-subtitulo">Preparo artesanal, sem excessos e pensado para acompanhar a sua rotina em
+                Aracaju.</p>
+
+            <div class="ingredientes-grid">
+                <article class="ingrediente-card">
+                    <i class="fas fa-leaf ingrediente-icone" aria-hidden="true"></i>
+                    <h3>Seleção botânica</h3>
+                    <p>Infusões e combinações preparadas com ingredientes escolhidos para sabor equilibrado e leveza no
+                        dia a dia.</p>
+                </article>
+
+                <article class="ingrediente-card">
+                    <i class="fas fa-snowflake ingrediente-icone" aria-hidden="true"></i>
+                    <h3>Frescor na geladeira</h3>
+                    <p>Bebidas entregues geladas e prontas para consumo, mantendo o frescor do preparo até a hora de
+                        beber.</p>
+                </article>
+
+                <article class="ingrediente-card">
+                    <i class="fas fa-bolt ingrediente-icone" aria-hidden="true"></i>
+                    <h3>Foco e energia sem excessos</h3>
+                    <p>Opções como o Hype Drink completam a linha com proposta funcional, sem pesar na rotina.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="sobre" class="secao sobre-secao">
+            <div class="sobre-grid">
+                <div class="sobre-texto">
+                    <h2>Feito para a sua rotina</h2>
+                    <p>Começamos com o cuidado de casa e transformamos em bebidas práticas para quem quer manter
+                        constância sem perder tempo na cozinha.</p>
+                    <p>Cada pedido em Aracaju é feito com atenção aos detalhes — do preparo ao atendimento direto pelo
+                        WhatsApp, do jeito simples e próximo que a gente acredita.</p>
+                    <a href="https://api.whatsapp.com/send?phone=5579991510407&text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20tirar%20uma%20dúvida%20sobre%20as%20bebidas"
+                        target="_blank" rel="noopener noreferrer" class="btn">
+                        <i class="fab fa-whatsapp"></i> Falar com a gente
+                    </a>
+                </div>
+
+                <div class="sobre-visual">
+                    <div class="sobre-destaque-box">
+                        <strong>Aracaju • SE</strong>
+                        <span>Preparo artesanal e atendimento direto pelo WhatsApp</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="secao">
+            <h2>Dúvidas frequentes</h2>
+            <p class="secao-subtitulo">Respostas rápidas sobre pedidos, conservação e entrega em Aracaju.</p>
+
+            <div class="faq-lista">
+                <details class="faq-item">
+                    <summary>Como funciona a entrega em Aracaju?</summary>
+                    <p>Você faz o pedido direto pelo WhatsApp, escolhe o Protocolo 5 Dias, o Kit Equilíbrio ou o Hype
+                        Drink e combinamos a entrega ou retirada em Aracaju.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Como devo conservar as bebidas depois de receber?</summary>
+                    <p>Mantenha sempre sob refrigeração. Após abrir, consuma em até 24 horas para aproveitar o frescor e
+                        a qualidade do preparo.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Qual a diferença entre os produtos?</summary>
+                    <p>O Protocolo 5 Dias vem em kit com 5 garrafas de 500ml para acompanhar a semana; o Kit Equilíbrio
+                        também é em kit de 500ml para a rotina diária; e o Hype Drink é vendido por unidade em copo de
+                        500ml com proposta funcional.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Posso montar meu pedido pelo WhatsApp antes de fechar?</summary>
+                    <p>Com certeza. Pelo WhatsApp você tira dúvidas, confere disponibilidade e sabores e fecha o pedido
+                        sem complicação.</p>
+                </details>
+            </div>
+        </section>
+
+        <section id="cta-final" class="secao cta-final">
+            <div class="cta-final-box">
+                <i class="fas fa-glass-water cta-icone" aria-hidden="true"></i>
+                <h2>Pronto para deixar a sua rotina mais leve?</h2>
+                <p>Peça o Protocolo 5 Dias, o Kit Equilíbrio ou o Hype Drink direto pelo WhatsApp em Aracaju.</p>
+                <a href="https://api.whatsapp.com/send?phone=5579991510407&text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20pedido"
+                    target="_blank" rel="noopener noreferrer" class="btn btn-claro">
+                    <i class="fab fa-whatsapp"></i> Chamar no WhatsApp
+                </a>
+            </div>
+        </section>
     </main>
-    <footer></footer>
+
+    <footer class="rodape">
+        <div class="rodape-conteudo">
+            <a href="#hero" class="marca">
+                <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 20C4 10 10 4 20 4c0 10-6 16-16 16Z" fill="#2F6B1E" />
+                    <path d="M4 20 14 10" stroke="#fff" stroke-width="1.6" stroke-linecap="round" />
+                </svg>
+                <span>Protocolo 5 dias</span>
+            </a>
+
+            <p class="rodape-info">Aracaju • SE — Atendimento direto pelo WhatsApp</p>
+
+            <nav class="rodape-links" aria-label="Links do rodapé">
+                <a href="#como-funciona">Como funciona</a>
+                <a href="#produtos">Produtos</a>
+                <a href="#ingredientes">Ingredientes</a>
+                <a href="#faq">Dúvidas</a>
+            </nav>
+        </div>
+    </footer>
 </body>
 
 </html>
